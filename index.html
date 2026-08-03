@@ -1,0 +1,710 @@
+<!DOCTYPE HTML>
+<!--
+	Big Picture by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Pixel Nexus</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		
+		<!--Google Font-->
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+		
+		
+		<!-- Favicon -->
+		<link rel="icon" href="images/favicon.png">
+
+		
+		<!--My internal CSS -->
+		
+	<style>
+		
+		
+		/* Move down the intro background image */
+		body {padding-top: 0}
+		
+		
+		
+		/* Google Font */
+		.boldonse-regular {
+		  font-family: "Boldonse", system-ui;
+		  font-weight: 500;
+		  font-style: normal;
+		}
+
+		
+		
+		
+		/* Header */
+
+	#header {
+		position: fixed;
+		z-index: 10000;
+		left: 0;
+		top: 0;
+		width: 100%;
+		background: #000000;
+		height: 4em;
+		line-height: 3em;
+		box-shadow: 0 0 0.15em 0 rgba(0, 0, 0, 0.1);
+	}
+
+		#header h1 {
+			position: absolute;
+			left: 1em;
+			top: 0;
+			height: 4em;
+			line-height: 3em;
+			cursor: default;
+			color: #FFFFFF;
+			margin-top: 15px;
+		}
+		
+		header h2 {
+			
+		  font-family: "Boldonse", system-ui;
+		  font-weight: 500;
+		  font-style: normal;
+		  font-size: 95%;
+		}
+		
+		
+		
+		
+	    /*Page Name*/
+		#header nav { 
+		height: 4em;
+		line-height: 4em;
+		/* font-family: "Boldonse", system-ui;
+		font-weight: 400;
+		font-style: normal;
+		font-size: 80%;
+		*/
+		font-family: Impact, Haettenschweiler, "Franklin Gothic Bold", "Arial Black", "sans-serif";
+		text-transform: uppercase;}
+		
+		
+		/* Navigation Link Colors */
+		#header nav a:link	{ color:#FFFFFF}
+		#header nav a:visited	{ color:red}
+		#header nav a:hover	{ color:#58CCF5;
+		background-color: rgba(167,81,172,50); border-radius: 0.2em;}
+		/*background: #e34b8f;
+		background: radial-gradient(circle, rgba(227, 75, 143, 1) 0%, rgba(172, 153, 206, 1) 69%, rgba(148, 187, 233, 1) 83%);
+		#header nav a:active { color:#58C3F7} */
+		
+		
+		
+		/* Three */
+
+		#three {
+			background: url("images/overlay.png"), url("images/three.jpg");
+			background-size: 256px 256px, cover;
+			background-attachment: fixed, fixed;
+			background-position: top left, center center;
+		}
+			
+			
+		/*Editing The Boxes*/
+		
+		.box	{
+			background:rgba(177,122,195,0.50);
+			-webkit-border-radius: 20px;
+			border-radius: 20px;
+			color: #FFFFFF;
+			/*border: 2px dashed white; */
+		}
+		
+		.button, 
+		button {color: red; border: 1px solid red;}
+		
+		
+		/* Editing the Contact Area */
+		
+		.style3 {text-align: left;}
+		
+		
+		/*Footer*/
+		#footer	{background-color: #000000;}
+		
+		/*Slider*/ 
+		.slider-container {
+            width: 80%;
+            margin: 50px auto;
+            overflow: hidden;
+            position: relative;
+        }
+        .slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .slide {
+            min-width: 100%;
+            box-sizing: border-box;
+        }
+        .slide img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .nav-buttons {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: none;
+            justify-content: space-between;
+            transform: translateY(-50%);
+        }
+        .nav-buttons button {
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: auto;
+        }
+		
+		
+		
+		/* product-slider for products tab */
+		
+	.product-section {
+      max-width: 2000px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-carousel {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .carousel-inner {
+      display: flex;
+      transition: transform 0.5s ease;
+    }
+
+    .carousel-item {
+      flex: 0 0 100%;
+      box-sizing: border-box;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .carousel-item img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 90px;
+    }
+
+    .carousel-item h3 {
+      font-size: 1.2rem;
+      margin: 50px 0;
+    }
+
+    .carousel-item p {
+      color: #F1F1F1;
+      font-weight: bold;
+    }
+
+    .add-to-cart {
+      background: #61AADB;
+      color: white;
+	  align-content: center;
+      border-color: black;
+      padding-bottom: 10px 20px;
+	  margin: auto;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .add-to-cart:hover {
+      background: #2980b9;
+    }
+
+    .carousel-prev,
+    .carousel-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      padding: 6px;
+      cursor: pointer;
+      font-size: 1.5rem;
+    }
+
+    .carousel-prev {
+      left: 10px;
+    }
+
+    .carousel-next {
+      right: 10px;
+    }
+
+    /* Responsive: Show 3 items on desktop */
+    @media (min-width: 768px) {
+      .carousel-item {
+        flex: 0 0 33.33%;
+      }
+    }
+		
+		
+		
+		
+		
+	/*Banner config */
+		  .banner {
+      width: 100%;
+      overflow: hidden;
+      background-color: #1a1a1a;
+      color: #ffffff;
+      padding: 10px 0;
+      white-space: nowrap;
+    }
+    .marquee {
+      display: inline-block;
+      animation: slide 20s linear infinite;
+    }
+    .marquee span {
+      font-size: 1.5rem;
+      font-weight: bold;
+      padding: 0 20px;
+    }
+    @keyframes slide {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+    @media (max-width: 768px) {
+      .marquee span {
+        font-size: 1rem;
+      }
+    }
+		
+		
+		/*
+		#contact { background-color:#BA48DF; }
+		*/
+		
+		
+	</style>	
+		
+	</head>
+	
+	
+	
+	
+	
+	<body class="is-preload">
+
+		<!-- Header -->
+			<header id="header">
+				<h1 class="boldonse-regular">Pixel Nexus</h1>
+				<nav>
+					<ul>
+						<li><a href="#intro">Home</a></li>
+						<li><a href="#one">Products</a></li>
+						<li><a href="#two">Setups</a></li>
+						<li><a href="#three">Early Access</a></li>
+						<li><a href="#work">Deals</a></li>
+						<li><a href="#contact">Feedback</a></li>
+					</ul>
+				</nav>
+			</header>
+		
+		
+		<!-- Intro -->
+		<!-- Slider HTML -->
+			<section id="intro" class="main style2 right dark fullscreen">
+				<div class="slider-container">
+        <div class="slider">
+            <div class="slide">
+                <img src="images/products/prod 1.png" alt="Microphone">
+            </div>
+            <div class="slide">
+                <img src="images/products/prod 2.png" alt="Keyboard">
+            </div>
+            <div class="slide">
+                <img src="images/products/prod 3.png" alt="PC">
+            </div>
+			<div class="slide">
+                <img src="images/products/prod 4.png" alt="Microphone">
+            </div>
+            <!--<div class="slide">
+                <img src="images/products/prod 5.png" alt="Keyboard">
+            </div> -->
+			<!--Slider for Css -->
+            <div class="slide">
+                <img src="images/products/prod 6.png" alt="PC">
+            </div>
+        </div>
+		
+        <div class="nav-buttons">
+            <button onclick="prevSlide()">❮</button>
+            <button onclick="nextSlide()">❯</button>
+        </div>
+    </div>
+	
+	<!--Slider Script -->
+    <script>
+        let currentIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const slider = document.querySelector('.slider');
+        const totalSlides = slides.length;
+
+        function updateSlider() {
+            slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        // Auto-slide every 2 seconds
+        setInterval(nextSlide, 2000);
+    </script>
+				
+				<!-- Intro -->
+				<div class="content box style2">
+					<header>
+						<h2>WELCOME</h2>
+					</header>
+					<p>Here at Pixel Nexus, We have a wide arrange of products, ranging from Microphones,
+						Keyboards, Gaming Computers, Monitors and Mousepads. </p>
+					<p>	<a href="#30"> <img src="images/arrow/arrow-down.png"></a></p>
+				</div>
+				
+				<a href="#one" class="button style2 down anchored">Next</a>
+			</section>
+		
+		
+		
+		
+		
+		
+
+		<!-- One-->
+
+					<section id="one" class="main style1 left dark fullscreen">
+					<section class="product-section">
+					<h2>Featured Products</h2>
+					<div class="product-carousel" id="productCarousel">
+					  <div class="carousel-inner">
+						<div class="carousel-item">
+						  <img src="images/featured products/gaming laptop 1.png" alt="Gaming Laptop">
+						  <h3>Asus Gaming Laptop</h3>
+						  <p>$559.99</p>
+						  <button class="add-to-cart">Add to Cart</button>
+						</div>
+						<div class="carousel-item">
+						  <img src="images/featured products/gaming laptop 2.png" alt="Gaming Laptop 2">
+						  <h3>HP OMEN Gaming Laptop</h3>
+						  <p>$999.99</p>
+						  <button class="add-to-cart">Add to Cart</button>
+						</div>
+						<div class="carousel-item">
+						  <img src="images/featured products/tablet.png" alt="Product 3">
+						  <h3>Tablet</h3>
+						  <p>$550.99</p>
+						  <button class="add-to-cart">Add to Cart</button>
+						</div>
+						<div class="carousel-item">
+						  <img src="images/featured products/mousepad.png" alt="Product 4">
+						  <h3>Razor Gaming Mousepad</h3>
+						  <p>$59.99</p>
+						  <button class="add-to-cart">Add to Cart</button>
+						</div>
+					  </div>
+					  <button class="carousel-prev" aria-label="Previous product">❮</button>
+					  <button class="carousel-next" aria-label="Next product">❯</button>
+					</div>
+				  </section>
+
+					<script>
+					document.addEventListener('DOMContentLoaded', () => {
+					  const carousel = document.querySelector('#productCarousel');
+					  const inner = carousel.querySelector('.carousel-inner');
+					  const items = carousel.querySelectorAll('.carousel-item');
+					  const prevBtn = carousel.querySelector('.carousel-prev');
+					  const nextBtn = carousel.querySelector('.carousel-next');
+					  let index = 0;
+					  const totalItems = items.length;
+
+					  function getItemsPerView() {
+						return window.innerWidth >= 768 ? 3 : 1;
+					  }
+
+					  function updateCarousel() {
+						const itemsPerView = getItemsPerView();
+						const offset = -(index * (100 / itemsPerView));
+						inner.style.transform = `translateX(${offset}%)`;
+					  }
+
+					  nextBtn.addEventListener('click', () => {
+						const itemsPerView = getItemsPerView();
+						if (index < totalItems - itemsPerView) {
+						  index++;
+						  updateCarousel();
+						}
+					  });
+
+					  prevBtn.addEventListener('click', () => {
+						if (index > 0) {
+						  index--;
+						  updateCarousel();
+						}
+					  });
+
+					  window.addEventListener('resize', () => {
+						updateCarousel();
+					  });
+
+					  // Initial update
+					  updateCarousel();
+					});
+				  </script>
+				<!-- <div class="content box">
+					<header>
+						<h2>Home</h2>
+					</header>
+					<p></p>
+					<p>	<a href="#30">More</a>				</p>
+					<!--<footer>
+						<a href="#one" class="button style2 down">More</a>
+					</footer> 
+				</div> -->
+				
+				<a href="#two" class="button style2 down anchored">Next</a>
+				
+			</section>
+
+		
+
+		<!-- Two -->
+			<section id="two" class="main style2 left dark fullscreen">
+				
+				<div class="content box style2">
+					<header>
+						<h2>Pixel Nexus Gaming Setup</h2>
+					</header>
+					<p>Unleash your full potential with the Pixel Nexus Gaming Setup, meticulously crafted for competitive gamers and esports enthusiasts. Whether you're dominating in Valorant, Fortnite, or Call of Duty, this setup delivers unmatched precision, speed, and comfort to elevate your gameplay to the next level.</p>
+					<p>	<a href="#30"> <img src="images/arrow/arrow-down.png"></a>			</p>
+				</div>
+				
+				
+				
+				
+				<a href="#three" class="button style2 down anchored">Next</a>
+			</section>
+		
+		
+		
+		
+		<!-- New Section Three -->
+			<div class="banner">
+			<div class="marquee">
+			  <span>↓ ↓ ↓ ↓ ↓ ↓ ↓ Next Generation Gaming PC ↓ ↓ ↓ ↓ Next Generation Gaming PC ↓ ↓ ↓ ↓</span>
+			  <span>↓ ↓ ↓ ↓ ↓ ↓ ↓ Next Generation Gaming PC ↓ ↓ ↓ ↓ Next Generation Gaming PC ↓ ↓ ↓ ↓</span>
+			</div>
+		  </div>
+			<section id="three" class="main style2 left dark fullscreen">
+				
+					
+					<div class="content box style2">
+					
+					<header>
+						<h2>Limited Edition Gaming PC</h2>
+					</header>
+					<p>Unleash unparalleled performance with our Limited Edition Gaming PC, crafted for elite gamers and enthusiasts. Powered by the latest Intel Core i9-13900KS processor and NVIDIA GeForce RTX 4090 GPU, this beast delivers blistering frame rates and stunning 8K visuals. With 64GB of DDR5 RAM and a 2TB NVMe SSD, you’ll experience lightning-fast load times and seamless multitasking. The custom-designed chassis features RGB lighting and advanced liquid cooling for optimal performance and style.</p>
+						
+					<header>
+					<h2>Why You Should Buy</h2>
+					</header>
+					<p>Exclusive Design: Only 100 units produced, each with a unique serialized badge.
+					Future-Proof Power: Built to dominate today’s AAA titles and tomorrow’s innovations.
+					Premium Components: Hand-selected, overclocked parts for maximum performance.
+					Lifetime Support: Dedicated 24/7 tech support and a 3-year warranty.
+					Collector’s Value: A rare investment for gaming enthusiasts and collectors alike.
+					Don’t miss your chance to own this masterpiece. Secure yours before they’re gone forever!</p>
+
+						
+						
+						<p>	<a href="#30"> <img src="images/arrow/arrow-down.png"></a>			</p>
+					
+						
+					
+					</div>
+					
+				<div class="content box style2">
+					
+						<h2>MSI Velox Gaming Desktop</h2>
+					
+					<img src="images/gaming pc/gaming pc.png" alt="Gaming Desktop">
+						 
+				</div>
+				
+				<a href="#three" class="button style2 down anchored">Next</a>
+			</section>
+
+		<!-- Work -->
+			<section id="work" class="main style3 primary">
+				<div class="content">
+					<header>
+						<h2>Unbeatable Gaming Mouse Deals!</h2>
+						<p>Upgrade your game with top-tier gaming mice from Logitech, Razer, and more! Enjoy pinpoint precision, customizable DPI (up to 26,000), programmable buttons, ergonomic designs, and RGB lighting. Choose wired for zero lag or wireless for freedom. Save up to 30% or grab free mouse pads with select purchases. Shop now—these deals won’t last!</p>
+						<p>	<a href="#30"> More</a>				</p>
+					</header>
+
+					<!-- Gallery  -->
+						<div class="gallery">
+							<article class="from-left">
+								<a href="images/fulls/01.jpg" class="image fit"><img src="images/thumbs/01.jpg" title="Mouse 1" alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/02.jpg" class="image fit"><img src="images/thumbs/02.jpg" title="Mouse 2" alt="" /></a>
+							</article>
+							<article class="from-left">
+								<a href="images/fulls/03.jpg" class="image fit"><img src="images/thumbs/03.jpg" title="Mouse 3" alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/04.jpg" class="image fit"><img src="images/thumbs/04.jpg" title="Mouse 4" alt="" /></a>
+							</article>
+							<article class="from-left">
+								<a href="images/fulls/05.jpg" class="image fit"><img src="images/thumbs/05.jpg" title="Mouse 5" alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/06.jpg" class="image fit"><img src="images/thumbs/06.jpg" title="Mouse 6" alt="" /></a>
+							</article>
+							<!-- Additional Gallery Images -->
+							<article class="from-left">
+								<a href="images/fulls/07.jpg" class="image fit"><img src="images/thumbs/07.jpg" title="Mouse 7" alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/08.jpg" class="image fit"><img src="images/thumbs/08.jpg" title="Mouse 8" alt="" /></a>
+							</article>
+							
+						</div>
+					
+					
+					<!-- Gallery  -->
+					<!--
+					<header>
+					<h2>Pixel Nexus Gaming Setup</h2>
+					</header>
+					<p>Unleash your full potential with the Pixel Nexus Gaming Setup, meticulously crafted for competitive gamers and esports enthusiasts. Whether you're dominating in Valorant, Fortnite, or Call of Duty, this setup delivers unmatched precision, speed, and comfort to elevate your gameplay to the next level.</p>
+						<div class="gallery">
+							<article class="from-left">
+								<a href="images/fulls/01.jpg" class="image fit"><img src="images/thumbs/01.jpg" title="Mouse 1" alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/02.jpg" class="image fit"><img src="images/thumbs/02.jpg" title="Mouse 2" alt="" /></a>
+							</article>
+							<article class="from-left">
+								<a href="images/fulls/03.jpg" class="image fit"><img src="images/thumbs/03.jpg" title="Mouse 3" alt="" /></a>
+							</article>
+							<article class="from-right">
+								<a href="images/fulls/04.jpg" class="image fit"><img src="images/thumbs/04.jpg" title="Mouse 4" alt="" /></a>
+							</article>
+							
+						</div> -->
+						<p> <a href="#"><img src="images/arrow/arrow-up.png"></a></p>
+					<!--
+						<header>
+						<h2 id="15">Say Hello.</h2>
+						<p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."</p>
+
+						<p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."</p>
+					
+						</header>
+					-->
+				</div>
+			</section>
+
+		<!-- Contact -->
+			<section id="contact" class="main style3 secondary">
+				<div class="content">
+					<!--
+					<header>
+						<h2 id="#15">Say Hello.</h2>
+						<p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."</p>
+					</header>
+					-->
+					
+					
+					
+					<div class="box">
+					<header>
+						<h2 id="30">Feedback</h2>
+						</header>
+						
+						<p>Feel free to offer any feedback and suggestions you would have about our products and website.</p>
+						<div class="form">
+						<form method="post" action="#">
+							<div class="fields">
+								<div class="field half"><input type="text" name="name" placeholder="Name" /></div>
+								<div class="field half"><input type="email" name="email" placeholder="Email" /></div>
+								<div class="field"><textarea name="message" placeholder="Message" rows="6"></textarea></div>
+							</div>
+							<ul class="actions special">
+								<li><input type="submit" value="Send Message" /></li>
+							</ul>
+						</form>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		<!-- Footer -->
+			<footer id="footer">
+
+				<!-- Icons -->
+					<ul class="icons">
+						<!--<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li> -->
+						 <li><a href="https://www.facebook.com" taget="_blank" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li> 
+						<li><a href="https://www.instagram.com" target="_blank" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+						<!--<li><a href="#" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li> -->
+						<!-- <li><a href="#" class="icon brands fa-dribbble"><span class="label">Dribbble</span></a></li>
+						<li><a href="#" class="icon brands fa-pinterest"><span class="label">Pinterest</span></a></li> -->
+					</ul>
+
+				<!-- Menu -->
+					<ul class="menu">
+						<li>&copy; Pixel Nexus</li>
+						<!--
+						<li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li> 
+						-->
+					</ul>
+
+			</footer>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.poptrox.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
